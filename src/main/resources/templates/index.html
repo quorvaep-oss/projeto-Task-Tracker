@@ -8,11 +8,11 @@
 <body>
 <h1>Formulario</h1>
 <form action="/formulario" method="POST">
-<div class="mb-3">
-    <label for="exampleFormControlInput1" class="form-label">Email address</label>
-    <input type="email" class="form-control" id="exampleFormControlInput1" name="email" placeholder="name@example.com" th:value="${email}">
-</div>
-    <button type="submit" >Salvar</button>
+    <div class="mb-3">
+        <label for="emailInput" class="form-label">Email address</label>
+        <input type="email" name="email" class="form-control" id="emailInput" placeholder="name@example.com">
+    </div>
+    <button type="submit" class="btn btn-primary">Salvar</button>
 </form>
 <div class="mb-3">
     <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
